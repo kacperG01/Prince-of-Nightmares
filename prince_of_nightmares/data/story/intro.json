@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+    	"*2When all hope seemed lost for Hamlet, a brave hero emerged and ended\n",
+		"the evil reign of Baron Herx.\n",
+
+		"He managed to find a hidden way into Hell, where he slew the devil\n",
+		"Baphomet in combat. As the foul demon collapsed, so did the corrupted baron.\n^",
+
+		"*3Soon after that, the archmagisters Orpheus and Erudyce were exposed\n",
+		"and disposed of as well. Our hero was crowned the new baron of Hamlet\n",
+		"and granted a blessing from the eternals.\n^",
+
+		"The town returned to its former glory and the people loved their new ruler.\n",
+		"One would assume that this was the beginning\n",
+		"of a new age of peace and prosperity.\n^",
+
+		"*1And it was. For a while.\n",
+
+		"*3Recently, citizens have been experiencing horrible nightmares,\n",
+		"in which they were tormented by their greatest fears\n",
+		"and vile monsters.\n",
+		
+		"Each bad dream would drain a part of the mortal's soul.\n",
+		"Those who got drained completely would go towards\n",
+		"an old forest known as Lightless Grove... only to never return.\n^",
+
+		"The new baron decided to do something about it.\n",
+		"He assembled a party of 4 elite mercenaries and sent them to the Grove.\n",
+		"Their objective is to find the source of those nightmares and destroy it.\n^",
+
+		"*2Unfortunately, the four heroes experienced a\n",
+		"horrible nightmare on the very first night of their quest.\n",
+
+		"*1In it, they met... the prince.\n"
+    ],
+    "images": [
+    	"images/ui/Main Menus/Story/black.png",
+    	"images/ui/Main Menus/Story/HumanThrone.png",
+    	"images/ui/Main Menus/Story/intro1.png",
+    	"images/ui/Main Menus/Story/black.png",
+		"images/ui/Main Menus/Story/HumanThrone.png",
+		"images/ui/Main Menus/Story/black.png"
+    ]
+}

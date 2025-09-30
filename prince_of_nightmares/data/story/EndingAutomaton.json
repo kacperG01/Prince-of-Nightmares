@@ -1,0 +1,63 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+		"*1And so, with combined efforts, the four mercenaries defeated prince Zarlenot.\n",
+
+		"*2After he faded into ash, the heroes returned to the mortal realm, where\n",
+		"they reunited with Automaton Sage.\n",
+
+		"\"Well done, my friends\" he says. \"Now that Zarlenot is gone, we\n",
+		"have but one more thing to take care of. Did you get the orb?\"\n^",
+
+		"*1You present the purple mystic orb to the Sage.\n",
+
+		"*3\"This orb is the source of the prince's power.\n",
+		"Baron Herx used to exploit it too, believe it or not.\n",
+		"Your magic and weaponry unfortunately cannot damage it.\n",
+
+		"*2But I know a way to destroy it for good. So please,\n",
+		"trust me and give it to me.\"\n",
+
+		"*1...\n",
+
+		"*2Your programming tells you that this is the\n",
+		"correct course of action. You give the orb to the Sage without hesitation.\n",
+
+		"*3He thanks you for your cooperation.\n",
+		"He also mentions that this orb managed to turn many good men\n",
+		"evil with false promises.\n",
+
+		"You didn't feel affected by the orb at all though.\n",
+		"And the sage didn't seem to as well.\n",
+		"Is it because both of you are automatons?\n^",
+
+		"*1You return to Hamlet to collect your bounty from the Baron.\n",
+
+		"*3The townsfolk celebrate the victory along with your friends.\n",
+		"But you choose to not participate. Your mechanical mind is\n",
+		"too conflicted.\n^",
+
+		"*3You were able to resist the influence of the orb, because you\n",
+		"don't have the same flaws as fleshlings. But at the same time,\n",
+		"you realise that you knew the right thing...\n",
+
+		"*1...because you were designed that way.\n",
+
+		"*2You have a consciousness, but it can easily be manipulated.\n",
+		"Just in a different way.\n",
+
+		"You found a new purpose. To find a state of mind that is immune\n",
+		"to all sorts of manipulation and deception.\n^",
+
+		"*1But what will you have to do to accomplish that?\n"
+    ],
+    "images": [
+	"images/ui/Main Menus/Story/black.png",
+	"images/ui/Main Menus/Story/PowerWaiting.png",
+	"images/ui/Main Menus/Story/black.png",
+	"images/ui/Main Menus/Story/MagiciansGuild.png",
+	"images/ui/Main Menus/Story/black.png",
+	"images/ui/Main Menus/Story/PowerWaiting.png"
+    ]
+}

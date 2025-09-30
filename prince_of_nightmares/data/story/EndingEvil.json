@@ -1,0 +1,45 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+		"*1And so, with combined efforts, the four mercenaries defeated prince Zarlenot.\n",
+
+		"*2After he faded into ash, the heroes returned to the mortal realm, where\n",
+		"they reunited with Automaton Sage.\n",
+
+		"\"Well done, my friends\" he says. \"Now that Zarlenot is gone, we\n",
+		"have but one more thing to take care of. Did you get the orb?\"\n^",
+
+		"*1You present the purple mystic orb to the Sage.\n",
+
+		"*3\"This orb is the source of the prince's power.\n",
+		"Baron Herx used to exploit it too, believe it or not.\n",
+		"Your magic and weaponry unfortunately cannot damage it.\n",
+
+		"*2But I know a way to destroy it for good. So please,\n",
+		"trust me and give it to me.\"\n",
+
+		"*1...\n",
+
+		"*2For a sage, he's a real fool.\n",
+		"Did he really think you'd do that?\n",
+
+		"*3You pretend to oblige and approach him slowly,\n",
+		"but then you swing your weapon and strike the sage down.\n",
+		"His rusty metal body falls to pieces in an instant.\n",
+
+		"You turn around and see your friends drawing their weapons.\n",
+		"They look at you with disdain. Fools.\n",
+		"Did they truly not see it coming?\n",
+
+		"*2You kill each and every single one of them.\n",
+		"And it's not enough.\n",
+
+		"*1You've defeated the prince. Now you're hunting down the baron.\n"
+    ],
+    "images": [
+	"images/ui/Main Menus/Story/black.png",
+	"images/ui/Main Menus/Story/PowerWaiting.png",
+	"images/ui/Main Menus/Story/black.png"
+    ]
+}

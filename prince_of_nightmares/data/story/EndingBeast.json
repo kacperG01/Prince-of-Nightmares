@@ -1,0 +1,58 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+		"*1And so, with combined efforts, the four mercenaries defeated prince Zarlenot.\n",
+
+		"*2After he faded into ash, the heroes returned to the mortal realm, where\n",
+		"they reunited with Automaton Sage.\n",
+
+		"\"Well done, my friends\" he says. \"Now that Zarlenot is gone, we\n",
+		"have but one more thing to take care of. Did you get the orb?\"\n^",
+
+		"*1You present the purple mystic orb to the Sage.\n",
+
+		"*3\"This orb is the source of the prince's power.\n",
+		"Baron Herx used to exploit it too, believe it or not.\n",
+		"Your magic and weaponry unfortunately cannot damage it.\n",
+
+		"*2But I know a way to destroy it for good. So please,\n",
+		"trust me and give it to me.\"\n",
+
+		"*1...\n",
+
+		"*2You take a step towards the Sage, ready to hand the orb\n",
+		"to him.\n",
+
+		"*2But then you hear demonic whispers from within it.\n",
+		"They show you a vision of what's to come.\n^",
+		
+		"*3You see your kind at war with humanity.\n",
+		"The baron of Hamlet wants to exterminate you all\n",
+		"for his personal gains.\n",
+
+		"*3You realize that if you destroy the orb,\n",
+		"nothing will change.\n",
+		"Your kind will still be despised.\n^",
+
+		"*1You refuse to accept this fate.\n",
+
+		"*2You swing your weapon and strike the sage down.\n",
+		"His rusty metal body falls to pieces in an instant.\n",
+
+		"You turn towards your friends.\n",
+		"You can see the shock in their faces.\n",
+
+		"*3You don't care if they accept it or not.\n",
+		"This is your new mission now and those who oppose you\n",
+		"will regret it.\n",
+
+		"*1You've defeated the prince. Now you're hunting down the baron.\n"
+    ],
+    "images": [
+	"images/ui/Main Menus/Story/black.png",
+	"images/ui/Main Menus/Story/PowerWaiting.png",
+	"images/ui/Main Menus/Story/intro3.png",
+	"images/ui/Main Menus/Story/black.png"
+    ]
+}
